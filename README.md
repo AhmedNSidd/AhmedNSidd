@@ -10,7 +10,7 @@ Outside work, I run a home lab with 40+ self-hosted services, and I fix things i
 - [Overseerr](https://github.com/sct/overseerr/pull/3724): added support for requesting TV show specials
 - [octo.nvim](https://github.com/pwntester/octo.nvim/pull/1077): fixed the broken `:Octo review commit` workflow
 - [Pulsarr](https://github.com/jamcalli/Pulsarr/pull/1178): added a watchlist exclusion system
-- [Ardia](https://github.com/ardia-browser/ardia/pull/4562): made keyboard shortcuts and extension buttons work in the Windows engine
+- Ardia: made [keyboard shortcuts](https://github.com/ardia-browser/ardia/pull/4562) and [extension buttons](https://github.com/ardia-browser/ardia/pull/4582) work in the Windows engine
 
 #### Earlier projects
 
