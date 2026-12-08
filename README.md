@@ -12,4 +12,9 @@ Outside work, I run a home lab with 40+ self-hosted services, and I fix things i
 - [Pulsarr](https://github.com/jamcalli/Pulsarr/pull/1178): added a watchlist exclusion system
 - [Ardia](https://github.com/ardia-browser/ardia/pull/4562): made keyboard shortcuts and extension buttons work in the Windows engine
 
+#### Earlier projects
+
+- [snake-ai](https://github.com/AhmedNSidd/snake-ai): won first place in the intermediate division at Battlesnake Victoria 2019
+- [IH Volunteering](https://github.com/IslandHealthVolunteering/IHVolunteeringAndroid): an app for Island Health volunteers that won 2nd place and the People's Choice Award at Code Hack 2020
+
 [LinkedIn](https://linkedin.com/in/ahmednsidd)
