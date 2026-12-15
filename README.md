@@ -6,11 +6,8 @@ Outside work, I run a home lab with 40+ self-hosted services, and I fix things i
 
 #### Open-source contributions
 
-- [avante.nvim](https://github.com/avante-corp/avante.nvim/pull/2618): added a setting to limit the height of the selected files panel
-- [Overseerr](https://github.com/sct/overseerr/pull/3724): added support for requesting TV show specials
-- [octo.nvim](https://github.com/pwntester/octo.nvim/pull/1077): fixed the broken `:Octo review commit` workflow
-- [Pulsarr](https://github.com/jamcalli/Pulsarr/pull/1178): added a watchlist exclusion system
 - Ardia: made [keyboard shortcuts](https://github.com/ardia-browser/ardia/pull/4562) and [extension buttons](https://github.com/ardia-browser/ardia/pull/4582) work in the Windows engine
+- Also contributed to avante.nvim, Overseerr, octo.nvim and Pulsarr
 
 #### Projects
 
