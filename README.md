@@ -13,6 +13,7 @@ Outside work, I run a home lab with 40+ self-hosted services, and I fix things i
 
 - [Sonora](https://github.com/AhmedNSidd/sonora): shows what you're playing on Spotify on your Telegram profile photo. Self-hosted, runs in Docker.
 - [Spotter](https://github.com/AhmedNSidd/spotter): a Telegram bot that tells you when a Twitch streamer goes live, or only when they're playing the game you care about. Try it at [@SpotterLiveBot](https://t.me/SpotterLiveBot).
+- [Ichi](https://github.com/AhmedNSidd/ichi): a quick card game for Telegram groups that plays right inside the chat. Try it at [@playichibot](https://t.me/playichibot).
 
 #### Earlier projects
 
